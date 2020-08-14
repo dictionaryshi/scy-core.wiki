@@ -1,1 +1,1 @@
-Welcome to the scy-core wiki!
+# scy-core 致力于打造开发中通用核心组件
