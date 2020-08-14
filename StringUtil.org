@@ -2,13 +2,13 @@
 
 1. public static boolean isEmpty(String str) 字符串非"空"判断
 1. public static String format(String template, Object... args) 字符串格式化
-1. public static String join(Iterable<?> iterable, String separator)
-1. public static List<String> split(String str, Pattern pattern)
-1. public static String replace(String text, String searchString, String replacement)
-1. public static String replaceIgnoreCase(String text, String searchString, String replacement)
-1. public static String removeStart(String str, String remove)
-1. public static String removeStartIgnoreCase(String str, String remove)
-1. public static String removeEnd(String str, String remove)
-1. public static String removeEndIgnoreCase(String str, String remove)
-1. public static boolean isNumber(String str)
+1. public static String join(Iterable<?> iterable, String separator) 集合转化为字符串
+1. public static List<String> split(String str, Pattern pattern) 字符串转换为集合
+1. public static String replace(String text, String searchString, String replacement) 替换字符串内容
+1. public static String replaceIgnoreCase(String text, String searchString, String replacement) 忽略大小写替换字符串内容
+1. public static String removeStart(String str, String remove) 删除字符串前缀
+1. public static String removeStartIgnoreCase(String str, String remove) 忽略大小写删除字符串前缀
+1. public static String removeEnd(String str, String remove) 删除字符串尾缀
+1. public static String removeEndIgnoreCase(String str, String remove) 忽略大小写删除字符串尾缀
+1. public static boolean isNumber(String str) 判断字符串是否为数值类型
 
