@@ -10,5 +10,5 @@
 1. public static String removeStartIgnoreCase(String str, String remove)
 1. public static String removeEnd(String str, String remove)
 1. public static String removeEndIgnoreCase(String str, String remove)
-. public static boolean isNumber(String str)
+1. public static boolean isNumber(String str)
 
