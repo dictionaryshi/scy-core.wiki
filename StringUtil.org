@@ -2,7 +2,8 @@
 
 1. public static boolean isEmpty(String str) 字符串非"空"判断
 1. public static String format(String template, Object... args) 字符串格式化
-1. public static String join(Iterable<?> iterable, String separator) 集合转化为字符串
+1. public static String join(Iterable<?> iterable, String separator) 集合转换为字符串
+1. public static String join(String separator, Object... objects) 数组转换为字符串
 1. public static List<String> split(String str, Pattern pattern) 字符串转换为集合
 1. public static String replace(String text, String searchString, String replacement) 替换字符串内容
 1. public static String replaceIgnoreCase(String text, String searchString, String replacement) 忽略大小写替换字符串内容
