@@ -12,4 +12,5 @@
 1. public static String removeEnd(String str, String remove) 删除字符串尾缀
 1. public static String removeEndIgnoreCase(String str, String remove) 忽略大小写删除字符串尾缀
 1. public static boolean isNumber(String str) 判断字符串是否为数值类型
-
+1. public static String lineToHump(String str) 下划线转驼峰
+1. public static String humpToLine(String str) 驼峰转下划线
