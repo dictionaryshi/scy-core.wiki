@@ -1,0 +1,7 @@
+# 链路追踪工具类
+
+1. public static String setTraceId(String traceId) 设置链路id
+1. public static String getTraceId() 获取链路id
+1. public static void clearTrace() 清空链路变量
+1. public static void setMdcTraceId() 给日志上下文添加链路id
+1. public static void clearMdc() 清空日志上下文
