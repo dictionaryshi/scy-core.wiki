@@ -1,4 +1,4 @@
-# 链路追踪工具类
+* 链路追踪工具类
 
 1. public static String setTraceId(String traceId) 设置链路id
 1. public static String getTraceId() 获取链路id
