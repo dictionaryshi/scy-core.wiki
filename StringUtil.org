@@ -14,3 +14,4 @@
 1. public static boolean isNumber(String str) 判断字符串是否为数值类型
 1. public static String lineToHump(String str) 下划线转驼峰
 1. public static String humpToLine(String str) 驼峰转下划线
+1. public static String replaceCrLf(String str, String replacement) 替换字符串中的换行
