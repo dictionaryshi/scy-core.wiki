@@ -1,0 +1,3 @@
+* 格式化消息数据
+
+public static String format(String message, Throwable throwable, String k1, Object v1, String k2, Object v2, String k3, Object v3, String k4, Object v4, String k5, Object v5, String k6, Object v6) 格式化消息数据
