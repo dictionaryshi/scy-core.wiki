@@ -1,0 +1,2 @@
+
+public static List<DiffBO> diff(Object before, Object after) 获取对象属性差异
